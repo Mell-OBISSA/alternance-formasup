@@ -1,6 +1,6 @@
-# Plateforme décisionnelle - FormaSup Auvergne
+# Plateforme décisionnelle de FormaSup Auvergne
 
-Présentation de la plateforme de données et de pilotage de FormaSup Auvergne, que j'ai **reprise de ma prédécesseure** pendant mon stage (avril 2026) et que j'**administre et fais évoluer** depuis, dans le cadre de mon alternance (Data, BI et DevOps).
+Présentation de la plateforme de données et de pilotage de FormaSup Auvergne, que j'ai **reprise de ma prédécesseure** pendant mon stage (d'avril à juillet 2026) et que j'**administre et fais évoluer** depuis, aujourd'hui en alternance (Data, BI et DevOps).
 
 Je ne suis pas le concepteur initial de cette plateforme. Mon travail consiste à la faire tourner, la fiabiliser et l'enrichir, et à monter en compétences sur une infrastructure déjà en place.
 
@@ -58,11 +58,11 @@ J'ai repris cette plateforme en cours de route. Concrètement, ce que je fais de
 - **Administration et exploitation** : faire tourner l'infrastructure Docker, gérer les accès, surveiller les traitements nocturnes.
 - **Fiabilisation** : corriger et améliorer la qualité des données, diagnostiquer les incidents, sécuriser les traitements.
 - **Évolution** : ajouter des indicateurs et des tableaux de bord selon les besoins des partenaires.
-- **Documentation** : reprendre et compléter la documentation technique, pour que la plateforme reste maintenable après moi, comme elle me l'a été.
+- **Documentation** : reprendre et compléter la documentation technique, pour que la plateforme reste facile à reprendre après moi.
 
 ## Ce que ça m'apporte
 
-Je suis arrivé sur ce poste sans maîtriser toute la stack, et je l'ai apprise sur une infrastructure réelle et en production. C'est une vision concrète d'un système décisionnel de bout en bout : de la donnée de gestion jusqu'au tableau de bord d'un partenaire, en passant par la qualité des données, la modélisation d'un entrepôt, la conteneurisation et le déploiement automatisé. C'est le fil conducteur de mon orientation vers l'ingénierie informatique.
+Je suis arrivé sur ce poste sans maîtriser toute la stack, et je l'ai apprise sur une infrastructure réelle et en production. C'est une vision concrète d'un système décisionnel de bout en bout : de la donnée de gestion jusqu'au tableau de bord d'un partenaire, en passant par la qualité des données, la modélisation d'un entrepôt, la conteneurisation et le déploiement automatisé. C'est aussi ce qui m'a donné envie de continuer en école d'ingénieur informatique.
 
 ## Note de confidentialité
 
